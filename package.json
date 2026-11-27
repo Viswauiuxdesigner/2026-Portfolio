@@ -1,0 +1,20 @@
+{
+  "name": "viswa-2026-portfolio",
+  "version": "1.0.0",
+  "description": "3D WebGL Particle Interactive Portfolio for Viswavasantharaj T (UI/UX & Graphic Designer)",
+  "main": "server.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "keywords": [
+    "portfolio",
+    "ui-ux",
+    "threejs",
+    "webgl",
+    "interactive",
+    "designer"
+  ],
+  "author": "Viswavasantharaj T",
+  "license": "MIT"
+}
